@@ -10,4 +10,12 @@
 
  ![Captura de pantalla (12)](https://user-images.githubusercontent.com/115761155/195993936-05eccf3c-1a9f-4508-bbfc-93535956f149.png)
 
-4.
+4.Instalamos Apache NetBeans
+
+![Captura de pantalla (13)](https://user-images.githubusercontent.com/115761155/195997813-0469f7e5-5b39-4154-b624-a8aeb2dc43b4.png)
+
+![Captura de pantalla (14)](https://user-images.githubusercontent.com/115761155/195997843-9fb8bef2-5652-42ae-882b-9d84a8c68dd5.png)
+
+![Captura de pantalla (15)](https://user-images.githubusercontent.com/115761155/195997880-a75046ea-26fc-45ca-8942-81ce41d50c96.png)
+
+![Captura de pantalla (16)](https://user-images.githubusercontent.com/115761155/195997909-8b7e8d97-095a-41a1-823d-7aaf1060a33b.png)

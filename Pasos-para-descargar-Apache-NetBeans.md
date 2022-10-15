@@ -19,3 +19,7 @@
 ![Captura de pantalla (15)](https://user-images.githubusercontent.com/115761155/195997880-a75046ea-26fc-45ca-8942-81ce41d50c96.png)
 
 ![Captura de pantalla (16)](https://user-images.githubusercontent.com/115761155/195997909-8b7e8d97-095a-41a1-823d-7aaf1060a33b.png)
+
+5. Buscamos el programa Apache NetBeans
+
+![Captura de pantalla (17)](https://user-images.githubusercontent.com/115761155/195998095-255f17c4-2f9e-45c2-b26f-7e02a0d66d92.png)

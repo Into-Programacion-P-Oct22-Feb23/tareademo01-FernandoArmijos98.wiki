@@ -17,3 +17,7 @@
 5. El programa se instalo correctamente
 
 ![Captura de pantalla (7)](https://user-images.githubusercontent.com/115761155/195990594-48b124f6-d1af-4fa5-bf81-165d6867b7da.png)
+
+6. Buscamos el programa Java 
+
+![Captura de pantalla (25)](https://user-images.githubusercontent.com/115761155/196298893-bffb8b6a-821d-4b3b-b9a2-39d1a39e27a1.png)
